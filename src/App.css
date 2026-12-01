@@ -2041,9 +2041,12 @@ summary::-webkit-details-marker {
 .role-tabs > a:hover {
   color: var(--accent);
 }
+/* Selected tab: a state, not an action, so it must not look like the solid
+   Download PDF button right below it. Same accent underline as the site nav. */
 .role-tabs > a[aria-current='page'] {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: inset 0 -2px 0 var(--accent);
 }
 .resume-pages {
   display: grid;
