@@ -87,7 +87,7 @@ The resume shows on the page as images of its pages (rendered by Cloudinary), wi
 
 Roles and default tags: `full-stack` (`react-node`), `ai-engineer` (`ai-engineer`), `backend` (`backend`). Names listed in a role's `variants` are prerendered by `scripts/prerender.cjs` with their own link preview, and can set their own `title` and `summary` (for example `python-node-react`). Any other name works too, with the homepage preview.
 
-Files live in Cloudinary (cloud `iaarfexv`). The Cloudinary console is the admin:
+Files live in Cloudinary (cloud `kanus7cb`; moved from `iaarfexv` on 1 December 2026). The Cloudinary console is the admin, and `~/Downloads/resume/resume.sh cloud` uploads and tags from the terminal:
 
 1. Upload the resume PDF and/or the intro video under Assets.
 2. Tag both with the same name (the role's default tag, or a new name for a variant).

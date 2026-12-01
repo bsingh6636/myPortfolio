@@ -4,7 +4,7 @@
 // title and summary (unlisted names still work, with the homepage preview).
 import { profile } from './profile';
 
-export const cloudinaryCloud = 'iaarfexv';
+export const cloudinaryCloud = 'kanus7cb';
 
 export const roles = [
   {
@@ -12,6 +12,11 @@ export const roles = [
     tag: 'react-node',
     variants: {
       'react-node': {},
+      'node-react-python': {
+        title: 'Full Stack Engineer · Node.js, React, Python',
+        summary:
+          'Two years at Vedak building Node.js and Express services, React portals and MySQL on AWS: Zoom recording pipelines, SQS event processing and role-based access. I also shipped a Python RAG chatbot to production, and built an AI assistant with LLM tool calling.',
+      },
       'python-node-react': {
         title: 'Full Stack Engineer · Python, Node.js, React',
         summary:
