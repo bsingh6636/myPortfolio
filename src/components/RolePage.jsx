@@ -148,8 +148,6 @@ export default function RolePage({ role, name, tag, view: initialView }) {
       {view === 'resume' && resume === null && (
         <p className="role-summary">This resume isn’t available right now.</p>
       )}
-      {view === 'resume' && isReady(resume) && <ResumePages resume={resume} />}
-
       <div className="role-actions">
         {view === 'resume' && isReady(resume) && (
           <>
@@ -178,6 +176,8 @@ export default function RolePage({ role, name, tag, view: initialView }) {
           Full portfolio
         </a>
       </div>
+
+      {view === 'resume' && isReady(resume) && <ResumePages resume={resume} />}
 
       <footer className="role-footer">
         <span>Bengaluru · Immediate joiner · Open to relocation</span>
