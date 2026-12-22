@@ -67,6 +67,21 @@ export const projects = [
       'Five documents produce 41 chunks. Retrieval uses top_k=3 with a 0.65 similarity cutoff, which is being calibrated with near-miss evaluation questions. A learning prototype, not a production service.',
   },
   {
+    id: 'qr-rescue',
+    name: 'QR Rescue',
+    category: 'backend',
+    featured: true,
+    description:
+      'A free web tool that reads QR codes phone scanners give up on: blurry, faded, noisy or tiny codes, and photos of a screen with the mouse pointer over a corner. It shows a result only when the code’s own error check passes, so it never guesses.',
+    live: 'https://qr.brijeshhq.com',
+    technologies: ['Python', 'FastAPI', 'OpenCV', 'NumPy', 'ZXing-C++', 'JavaScript', 'Pytest'],
+    subtitle: 'Recovering unreadable QR codes with OpenCV',
+    contribution:
+      'Built with Claude Code under my direction. A FastAPI service straightens likely codes and runs up to 28 image-correction recipes through two decoders. When a corner square is covered, it finds the code by texture, fits the module grid to the patterns every QR code shares, and redraws them.',
+    technical:
+      'On a seeded benchmark of 520 damaged codes with known payloads, it reads 81% against 60% for a single ZXing read (pointer over a corner 2% to 78%, noise 40% to 100%), with no wrong payloads. Images are processed in memory and never stored. Payloads are classified (links, UPI, Wi-Fi) with basic link warnings.',
+  },
+  {
     id: 'fastapi-webhook-service',
     name: 'FastAPI Webhook Processing Service',
     category: 'backend',

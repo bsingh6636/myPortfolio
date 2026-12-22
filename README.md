@@ -36,7 +36,7 @@ The ESLint GitHub Actions workflow runs on every push and pull request, showing 
 npm run build
 ```
 
-This produces `build/` and prerenders the React components into `build/index.html`. Visitors and crawlers receive readable profile content before JavaScript runs. Native disclosures keep experience details and all eleven projects available without JavaScript. Interactive filters, theme preferences, and the contact form run in the browser.
+This produces `build/` and prerenders the React components into `build/index.html`. Visitors and crawlers receive readable profile content before JavaScript runs. Native disclosures keep experience details and all twelve projects available without JavaScript. Interactive filters, theme preferences, and the contact form run in the browser.
 
 Preview the production build:
 

@@ -23,7 +23,7 @@ export const roles = [
           'Two years at Vedak building React interfaces and REST backends in Python and Node.js. I shipped a Python RAG chatbot and an LLM classification service to production. Outside work, I built FastAPI services for retrieval with evaluation and for exactly-once webhook processing.',
       },
     },
-    title: 'Full Stack Engineer',
+    title: 'Full Stack Engineer · React, Node.js, SQL, MongoDB',
     summary:
       'Two years at Vedak building React portals and the Node.js, MySQL and AWS services behind them: Zoom recording pipelines, SQS event processing, and third-party integrations.',
   },
